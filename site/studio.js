@@ -19,7 +19,7 @@ const read = (key,fallback) => {try{return JSON.parse(localStorage.getItem(key))
 const write = (key,value) => {try{localStorage.setItem(key,JSON.stringify(value))}catch{}};
 let saved = new Set(Array.isArray(read('mascot-favorites',[])) ? read('mascot-favorites',[]) : []);
 let manualTheme; try{manualTheme=localStorage.getItem('mascot-theme')}catch{}
-function theme(value,persist=false){document.documentElement.dataset.theme=value;const dark=value==='dark';$('#theme-toggle').innerHTML=icons[dark?'sun':'moon'];$('#theme-toggle').setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');$('#theme-toggle').setAttribute('aria-pressed',String(dark));document.querySelector('meta[name=theme-color]').content=dark?'#20231e':'#f6f4ed';if(persist){manualTheme=value;try{localStorage.setItem('mascot-theme',value)}catch{}}}
+function theme(value,persist=false){document.documentElement.dataset.theme=value;const dark=value==='dark';$('#theme-toggle').innerHTML=icons[dark?'sun':'moon'];$('#theme-toggle').setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');$('#theme-toggle').setAttribute('aria-pressed',String(dark));document.querySelector('meta[name=theme-color]').content=dark?'#191919':'#f6f4ed';if(persist){manualTheme=value;try{localStorage.setItem('mascot-theme',value)}catch{}}}
 theme(['dark','light'].includes(manualTheme)?manualTheme:scheme.matches?'dark':'light');
 $('#theme-toggle').onclick=()=>theme(document.documentElement.dataset.theme==='dark'?'light':'dark',true);
 scheme.addEventListener('change',()=>{if(!['dark','light'].includes(manualTheme))theme(scheme.matches?'dark':'light')});
