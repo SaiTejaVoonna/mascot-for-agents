@@ -105,14 +105,14 @@ button:disabled{cursor:default}
 .desk-heading .mono{font-size:12px}
 .desk-heading svg{width:13px;height:13px;color:#89917d}
 .preview-stage{height:225px;position:relative;background:#eeeee4;background-image:linear-gradient(45deg,#e8e9df 25%,transparent 25%),linear-gradient(-45deg,#e8e9df 25%,transparent 25%),linear-gradient(45deg,transparent 75%,#e8e9df 75%),linear-gradient(-45deg,transparent 75%,#e8e9df 75%);background-size:16px 16px;background-position:0 0,0 8px,8px -8px,-8px 0}
-.preview-stage[data-tone=dark]{background:#2b3029}
+.preview-stage[data-tone=dark]{background:#181818}
 .preview-stage[data-tone=mint]{background:#d9e5d5}
 .preview-stage img{width:100%;height:100%;padding:8px}
 .preview-play{position:absolute;bottom:10px;left:10px;width:27px;height:27px;border:1px solid #d9dbd0;border-radius:50%;background:var(--white);display:grid;place-items:center}
 .preview-play svg{width:11px;height:11px}
 .tone-switch{position:absolute;right:11px;bottom:15px;display:flex;gap:7px}
 .tone-switch button{width:13px;height:13px;border-radius:50%;border:1px solid #929687;background:#f6f4ed}
-.tone-switch button:nth-child(2){background:#2b3029}
+.tone-switch button:nth-child(2){background:#181818}
 .tone-switch button:nth-child(3){background:#d9e5d5}
 .tone-switch button[aria-pressed=true]{outline:1px solid var(--ink);outline-offset:3px}
 .desk-info{padding:17px 15px 15px}
@@ -356,8 +356,9 @@ button[hidden],[hidden]{display:none!important}
 .toast{font-size:13px}
 .download[aria-busy=true]{opacity:.7}
 
-html[data-theme=dark]{color-scheme:dark;--paper:#20231e;--ink:#f5f6ec;--muted:#bac2b5;--line:#4d5547;--focus:#c6de9c;--surface:#2b3028;--stage:#374230;--coral:#4c3930;--lavender:#3c3e4b;--sand:#3d4033;--control:#f5f6ec}
-.preview-stage[data-tone=dark]{background:#20241e}
+/* Neutral dark surfaces keep colour in the mascot artwork rather than the UI. */
+html[data-theme=dark]{color-scheme:dark;--paper:#191919;--ink:#f2f2f2;--muted:#b6b6b6;--line:#4b4b4b;--focus:#dedede;--surface:#222222;--stage:#2b2b2b;--coral:#303030;--lavender:#343434;--sand:#383838;--control:#f2f2f2}
+.preview-stage[data-tone=dark]{background:#181818}
 .preview-stage[data-tone=mint]{background:#d9e5d5}
 .format-select button[aria-pressed=true]{background:var(--stage);color:var(--ink);border-color:var(--muted)}
 .solid,.download{color:var(--paper)}

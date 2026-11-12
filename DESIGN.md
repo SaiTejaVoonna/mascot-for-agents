@@ -8,6 +8,8 @@ The subject supplies the artwork: orange rectangular Claude, mint knot GPT, expr
 
 ## Tokens
 
+Dark mode uses neutral charcoal: page #191919, surface #222222, hero #262626, art stages #2b2b2b through #383838, borders #4b4b4b, primary text #f2f2f2 and muted text #b6b6b6. The browser theme colour and dark preview swatch match this neutral palette. Colour remains in the character artwork; the light theme retains its paper, sage and peach palette.
+
 - Paper: #f6f4ed
 - Ink: #252820
 - Muted text: #5b6255
