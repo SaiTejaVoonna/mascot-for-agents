@@ -1,10 +1,10 @@
 # Mascot for Agents
 
-## Video/theatre development branch
+## Little Theatre beta
 
-Theatre now includes illustrated campfire/podcast/rehearsal settings, pacing presets, a prepared CC0/public-domain sound pack and scene-format 0.2 settings. Real SFX's uisfx cues replace the old procedural palette; a recorded fireplace replaces filtered-noise ambience. See [audio preparation](docs/THEATRE_AUDIO.md). Open [Little Theatre](theatre/) on a local server; the main GitHub Pages gallery remains unchanged. See [format 0.2](docs/PERFORMANCE_FORMAT_V02.md) for agent-authored sound cues and settings.
+Try the [Little Theatre beta](https://saitejavoonna.github.io/mascot-for-agents/theatre/) from the site's More section. Write Claude/GPT dialogue, choose browser voices, add captions and sound cues, and explore the interactive campfire. The first Hello Studio includes scene JSON import/export. This is a free static-browser prototype; neural voice files load on demand. See the [Theatre guide](theatre/README.md), [audio credits and setup](docs/THEATRE_AUDIO.md), and [format 0.2](docs/PERFORMANCE_FORMAT_V02.md).
 
-The first [Hello Studio prototype](theatre/) lives on feature/video-theatre: editable Claude/GPT dialogue, browser voices, captions, speaking/listening states and scene JSON import/export. See [the prototype notes](theatre/README.md). This is a 2D rehearsal; 3D stages, prepared voices and precise lip sync are future work. The deployed main gallery remains revision 11.
+This is a 2D rehearsal; 3D stages, prepared voices and precise lip sync remain future work.
 
 ## Gallery revision 11
 
