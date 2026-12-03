@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#11191c">
+<title>Mascot Creator beta — Mascot for Agents</title>
+<meta name="description" content="Make a small, expressive mascot and export its reusable configuration. A browser-only beta from Mascot for Agents.">
+<link rel="stylesheet" href="creator.css?v=1"><link rel="icon" href="../site/brand.svg" type="image/svg+xml">
+</head>
+<body>
+<header class="topbar"><a class="back" href="../#more-section" aria-label="Back to Mascot for Agents">← <span>Mascot for Agents</span></a><span class="top-tag">EXPERIMENT 01 <i></i> BETA</span></header>
+<main class="app-shell">
+  <section class="intro"><p class="eyebrow"><span></span> A LITTLE CHARACTER WORKSHOP</p><h1>Make a mascot<br><em>feel like yours.</em></h1><p>Pick a shape, give it a look, then see it move. Your choices stay in this browser.</p></section>
+  <section class="creator" aria-label="Mascot creator">
+    <div class="preview-panel">
+      <div class="preview-top"><span><b class="live-dot"></b> LIVE PREVIEW</span><button id="reset" class="quiet-button" type="button">Reset</button></div>
+      <div id="stage" class="stage" data-action="idle" data-shape="buddy" aria-label="Mascot preview"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div id="character" class="character" role="img" aria-label="Mint buddy with a happy face"></div><div class="floor-shadow"></div><div id="speech" class="speech" aria-live="polite">Hello, friend!</div></div>
+      <div class="action-row" role="group" aria-label="Preview a movement"><button class="action active" data-action="idle" aria-pressed="true">Idle</button><button class="action" data-action="wave" aria-pressed="false">Wave</button><button class="action" data-action="bounce" aria-pressed="false">Bounce</button></div>
+      <p class="preview-note">A preview stage, not a full 3D rig. Motion respects reduced-motion settings.</p>
+    </div>
+    <div class="controls">
+      <div class="control-heading"><div><span class="step">01 / BUILD</span><h2>Your character</h2></div><span id="selection-label" class="selection-label">Mint buddy</span></div>
+      <fieldset><legend><span>01</span> Choose a body</legend><div class="shape-grid">
+        <button class="shape-choice selected" data-shape="buddy" aria-pressed="true"><span class="shape-icon buddy-icon"></span><small>Buddy</small></button>
+        <button class="shape-choice" data-shape="block" aria-pressed="false"><span class="shape-icon block-icon"></span><small>Block</small></button>
+        <button class="shape-choice" data-shape="cloud" aria-pressed="false"><span class="shape-icon cloud-icon"></span><small>Cloud</small></button>
+        <button class="shape-choice" data-shape="star" aria-pressed="false"><span class="shape-icon star-icon">✦</span><small>Star</small></button>
+      </div></fieldset>
+      <fieldset><legend><span>02</span> Pick a color</legend><div class="swatches" role="group" aria-label="Body color">
+        <button class="swatch selected" data-color="mint" aria-label="Mint" aria-pressed="true" style="--swatch:#8ee3c0"></button><button class="swatch" data-color="coral" aria-label="Coral" aria-pressed="false" style="--swatch:#ff927d"></button><button class="swatch" data-color="lilac" aria-label="Lilac" aria-pressed="false" style="--swatch:#baa5ff"></button><button class="swatch" data-color="sun" aria-label="Sunshine" aria-pressed="false" style="--swatch:#ffd36d"></button><button class="swatch" data-color="sky" aria-label="Sky blue" aria-pressed="false" style="--swatch:#76c6f2"></button><button class="swatch" data-color="ink" aria-label="Midnight blue" aria-pressed="false" style="--swatch:#6a8192"></button>
+      </div></fieldset>
+      <fieldset><legend><span>03</span> Set the mood</legend><div class="face-row" role="group" aria-label="Face expression"><button class="face-choice selected" data-face="happy" aria-pressed="true"><span>◡</span><small>Happy</small></button><button class="face-choice" data-face="curious" aria-pressed="false"><span>?</span><small>Curious</small></button><button class="face-choice" data-face="sleepy" aria-pressed="false"><span>⌣</span><small>Sleepy</small></button></div></fieldset>
+      <fieldset><legend><span>04</span> Add a little extra</legend><div class="extras" role="group" aria-label="Optional accessory"><button class="extra-choice" data-extra="scarf" aria-pressed="false"><span>〰</span> Scarf</button><button class="extra-choice" data-extra="antenna" aria-pressed="false"><span>✳</span> Antenna</button><button class="extra-choice" data-extra="none" aria-pressed="true"><span>—</span> None</button></div></fieldset>
+      <div class="upload-area"><label class="upload-button" for="art-upload">＋ Preview my own PNG</label><input id="art-upload" type="file" accept="image/png,image/webp"><span>Your art stays on this device. Upload changes the preview only.</span></div>
+      <button id="export" class="export-button">Export mascot recipe <span aria-hidden="true">↗</span></button><p id="export-status" class="export-status" role="status">Downloads a small JSON file agents can read.</p>
+    </div>
+  </section>
+  <section class="next-step"><span class="next-icon">✳</span><div><h2>A useful first step.</h2><p>This beta exports your design choices as a portable recipe. A future rig format can turn that recipe into reusable animations.</p></div><a href="https://github.com/SaiTejaVoonna/mascot-for-agents">See the project ↗</a></section>
+  <footer><span>MASCOT FOR AGENTS</span><span>Browser-only beta · no account needed</span></footer>
+</main>
+<script src="creator.js?v=1" defer></script>
+</body></html>
